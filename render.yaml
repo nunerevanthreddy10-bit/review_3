@@ -1,0 +1,15 @@
+# Render reads this file when you create a Blueprint from the repository.
+services:
+  - type: web
+    name: admitai-review-3
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGODB_URI
+        sync: false # Render asks for it
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ML_API_KEY
+        generateValue: true

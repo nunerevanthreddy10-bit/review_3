@@ -1,0 +1,12 @@
+{
+  "name": "admitai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "start": "node scripts/start.mjs",
+    "test": "npm --prefix server test"
+  },
+  "engines": { "node": ">=20.12" }
+}
