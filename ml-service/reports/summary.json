@@ -1,0 +1,295 @@
+{
+  "data": {
+    "rows": 500,
+    "missing": 0,
+    "duplicates": 0,
+    "out_of_range": 0,
+    "used": 500,
+    "train": 400,
+    "test": 100,
+    "ranges": {
+      "gre": [
+        290.0,
+        340.0
+      ],
+      "toefl": [
+        92.0,
+        120.0
+      ],
+      "university_rating": [
+        1.0,
+        5.0
+      ],
+      "sop": [
+        1.0,
+        5.0
+      ],
+      "lor": [
+        1.0,
+        5.0
+      ],
+      "cgpa": [
+        6.8,
+        9.92
+      ],
+      "research": [
+        0.0,
+        1.0
+      ]
+    },
+    "mean_chance": 0.72174
+  },
+  "feature_selection": {
+    "best_subsets": [
+      {
+        "size": 1,
+        "features": [
+          "cgpa"
+        ],
+        "cv_rmse": 0.06704193950200142
+      },
+      {
+        "size": 2,
+        "features": [
+          "gre",
+          "cgpa"
+        ],
+        "cv_rmse": 0.06256909160473678
+      },
+      {
+        "size": 3,
+        "features": [
+          "gre",
+          "lor",
+          "cgpa"
+        ],
+        "cv_rmse": 0.06107956638983132
+      },
+      {
+        "size": 4,
+        "features": [
+          "gre",
+          "toefl",
+          "lor",
+          "cgpa"
+        ],
+        "cv_rmse": 0.06032748234491585
+      },
+      {
+        "size": 5,
+        "features": [
+          "gre",
+          "toefl",
+          "lor",
+          "cgpa",
+          "research"
+        ],
+        "cv_rmse": 0.05979427354957353
+      },
+      {
+        "size": 6,
+        "features": [
+          "gre",
+          "toefl",
+          "university_rating",
+          "lor",
+          "cgpa",
+          "research"
+        ],
+        "cv_rmse": 0.05983027912101104
+      },
+      {
+        "size": 7,
+        "features": [
+          "gre",
+          "toefl",
+          "university_rating",
+          "sop",
+          "lor",
+          "cgpa",
+          "research"
+        ],
+        "cv_rmse": 0.06005777241317891
+      }
+    ],
+    "tree_importance": {
+      "gre": 0.06244626778249884,
+      "toefl": 0.00586689903734753,
+      "university_rating": 0.004411879393929658,
+      "sop": 0.014379476281500847,
+      "lor": 0.01360375361653468,
+      "cgpa": 0.8926390073693655,
+      "research": 0.006652716518822937
+    }
+  },
+  "models": [
+    {
+      "name": "LASSO",
+      "params": {
+        "alpha": 0.0005
+      },
+      "cv": {
+        "mae": 0.04321855729653924,
+        "rmse": 0.06045803061057319,
+        "r2": 0.8145412266578751
+      },
+      "test": {
+        "mae": 0.04261545120202309,
+        "rmse": 0.06083212089027642,
+        "r2": 0.819044159803951
+      }
+    },
+    {
+      "name": "Linear Regression",
+      "params": {
+        "fit_intercept": true
+      },
+      "cv": {
+        "mae": 0.04328878490246681,
+        "rmse": 0.06050289064986162,
+        "r2": 0.8142659026226368
+      },
+      "test": {
+        "mae": 0.04272265427705368,
+        "rmse": 0.06086588041578313,
+        "r2": 0.8188432567829628
+      }
+    },
+    {
+      "name": "SVM",
+      "params": {
+        "C": 10,
+        "epsilon": 0.05,
+        "gamma": "scale",
+        "kernel": "linear"
+      },
+      "cv": {
+        "mae": 0.04352382753694883,
+        "rmse": 0.06063295383631885,
+        "r2": 0.8134664983748083
+      },
+      "test": {
+        "mae": 0.04285521993953544,
+        "rmse": 0.061794131500795595,
+        "r2": 0.8132755653820236
+      }
+    },
+    {
+      "name": "Random Forest",
+      "params": {
+        "max_depth": 6,
+        "max_features": 0.5,
+        "min_samples_leaf": 1,
+        "n_estimators": 200
+      },
+      "cv": {
+        "mae": 0.0430983941104686,
+        "rmse": 0.0612141182454784,
+        "r2": 0.8098735291407372
+      },
+      "test": {
+        "mae": 0.04346645909870706,
+        "rmse": 0.06338118419973278,
+        "r2": 0.8035611486278506
+      }
+    },
+    {
+      "name": "ANN",
+      "params": {
+        "hidden_layers": [
+          32,
+          16
+        ],
+        "l2": 0.001,
+        "activation": "relu"
+      },
+      "cv": {
+        "mae": 0.045296080815342206,
+        "rmse": 0.06343984110130624,
+        "r2": 0.795796320297903
+      },
+      "test": {
+        "mae": 0.04591376408824032,
+        "rmse": 0.06476821495087487,
+        "r2": 0.794869356091798
+      }
+    },
+    {
+      "name": "KNN",
+      "params": {
+        "n_neighbors": 25,
+        "weights": "distance"
+      },
+      "cv": {
+        "mae": 0.04500355538092068,
+        "rmse": 0.06417902411379912,
+        "r2": 0.7910099505288297
+      },
+      "test": {
+        "mae": 0.047221418708094855,
+        "rmse": 0.06603553155541847,
+        "r2": 0.7867632553639772
+      }
+    },
+    {
+      "name": "Decision Tree",
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 10
+      },
+      "cv": {
+        "mae": 0.04765741662499051,
+        "rmse": 0.06725237554229997,
+        "r2": 0.7705148172487857
+      },
+      "test": {
+        "mae": 0.048040642371044856,
+        "rmse": 0.06840485221986567,
+        "r2": 0.7711870998913614
+      }
+    }
+  ],
+  "selected": {
+    "name": "LASSO",
+    "file": "lasso.joblib",
+    "rule": "lowest cross-validated RMSE",
+    "typical_error": 0.06639038944923564
+  },
+  "importance": [
+    {
+      "feature": "cgpa",
+      "label": "CGPA",
+      "mean_abs_shap": 0.058190572103117455
+    },
+    {
+      "feature": "gre",
+      "label": "GRE score",
+      "mean_abs_shap": 0.02578812941158784
+    },
+    {
+      "feature": "toefl",
+      "label": "TOEFL score",
+      "mean_abs_shap": 0.014911708430601028
+    },
+    {
+      "feature": "lor",
+      "label": "LOR rating",
+      "mean_abs_shap": 0.01314499647928417
+    },
+    {
+      "feature": "research",
+      "label": "Research experience",
+      "mean_abs_shap": 0.011423125943409667
+    },
+    {
+      "feature": "university_rating",
+      "label": "University rating",
+      "mean_abs_shap": 0.0022425667807900703
+    },
+    {
+      "feature": "sop",
+      "label": "SOP rating",
+      "mean_abs_shap": 0.0014399650423283334
+    }
+  ]
+}

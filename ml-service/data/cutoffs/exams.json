@@ -1,0 +1,29 @@
+{
+  "EAMCET": {
+    "label": "AP EAPCET (EAMCET) engineering",
+    "authority": "APSCHE, Andhra Pradesh",
+    "source": "APEAPCET-2024 [MPC stream] last rank details",
+    "site": "https://eapcet-sche.aptonline.in",
+    "rank_label": "Your EAPCET rank",
+    "note": "Final 2024 ranks. AU and SVU are the local areas, named after Andhra and Sri Venkateswara universities.",
+    "missing": ""
+  },
+  "NEET": {
+    "label": "NEET UG (MBBS in Andhra Pradesh)",
+    "authority": "Dr. NTR University of Health Sciences, Andhra Pradesh",
+    "source": "MBBS 2025-26 competent authority quota, last ranks up to phase 3",
+    "site": "https://drntr.uhsap.in",
+    "rank_label": "Your NEET all-India rank",
+    "note": "These are all-India NEET ranks for state quota seats, without special categories. The list has no separate ranks for women.",
+    "missing": ""
+  },
+  "PGCET": {
+    "label": "Karnataka PGCET (M.Tech)",
+    "authority": "Karnataka Examinations Authority",
+    "source": "PGCET 2025 first round allotment cut-off rank for M.Tech",
+    "site": "https://cetonline.karnataka.gov.in",
+    "rank_label": "Your PGCET rank",
+    "note": "First round 2025, Rest of Karnataka seats. Later rounds usually close at higher ranks. The list has no separate ranks for women.",
+    "missing": ""
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "info": {
+    "name": "AdmitAI API",
+    "description": "Start the app, then run Register once (or Log in). The token is saved for the other requests.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:5000"
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "id",
+      "value": ""
+    },
+    {
+      "key": "email",
+      "value": "student@example.com"
+    },
+    {
+      "key": "password",
+      "value": "change-this-1"
+    }
+  ],
+  "item": [
+    {
+      "name": "Account",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base}}/api/account/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Test Student\",\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code < 300) pm.collectionVariables.set('token', pm.response.json().token);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Log in",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base}}/api/account/login",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{email}}\",\n  \"password\": \"{{password}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code < 300) pm.collectionVariables.set('token', pm.response.json().token);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "My profile",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base}}/api/account/me"
+          }
+        },
+        {
+          "name": "Update profile",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base}}/api/account/me",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Test Student\",\n  \"scores\": {\n    \"gre\": 321\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Log out",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": "{{base}}/api/account/logout"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Predictions",
+      "item": [
+        {
+          "name": "Predict and save",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base}}/api/predictions",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"gre\": 320,\n  \"toefl\": 110,\n  \"university_rating\": 3,\n  \"sop\": 3.5,\n  \"lor\": 3.5,\n  \"cgpa\": 8.6,\n  \"research\": 1,\n  \"target\": \"Example University\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "if (pm.response.code === 201) pm.collectionVariables.set('id', pm.response.json().id);",
+                  "pm.test('chance is from 0 to 1', () => pm.expect(pm.response.json().chance).to.be.within(0, 1));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Wrong input (400)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base}}/api/predictions",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"gre\": 500,\n  \"toefl\": 110,\n  \"university_rating\": 3,\n  \"sop\": 3.5,\n  \"lor\": 3.5,\n  \"cgpa\": 8.6,\n  \"research\": 1,\n  \"target\": \"Example University\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "History",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base}}/api/predictions?page=1"
+          }
+        },
+        {
+          "name": "One prediction",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base}}/api/predictions/{{id}}"
+          }
+        },
+        {
+          "name": "PDF report",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base}}/api/predictions/{{id}}/report.pdf"
+          }
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{base}}/api/predictions/{{id}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "item": [
+        {
+          "name": "SOP rating",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base}}/api/sop",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"text\": \"I built a research project on crop disease detection with my professor, and we tested it with 12 farmers near Guntur. I built a research project on crop disease detection with my professor, and we tested it with 12 farmers near Guntur. I built a research project on crop disease detection with my professor, and we tested it with 12 farmers near Guntur. I built a research project on crop disease detection with my professor, and we tested it with 12 farmers near Guntur. \"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Model comparison",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base}}/api/models"
+          }
+        },
+        {
+          "name": "Exam options",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base}}/api/exams"
+          }
+        },
+        {
+          "name": "Check EAMCET rank",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base}}/api/exams/check",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"exam\": \"EAMCET\",\n  \"rank\": 25000,\n  \"category\": \"BC-B\",\n  \"gender\": \"Girls\",\n  \"course\": \"Computer Science and Engineering\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Check PGCET rank",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base}}/api/exams/check",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"exam\": \"PGCET\",\n  \"rank\": 3000,\n  \"category\": \"GM\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base}}/api/health"
+      }
+    }
+  ]
+}

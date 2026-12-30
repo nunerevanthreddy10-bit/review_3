@@ -1,0 +1,353 @@
+{
+  "steps": [
+    {
+      "step": "Downloaded",
+      "applications": 53644,
+      "students": 14798
+    },
+    {
+      "step": "Without repeated applications",
+      "applications": 53527,
+      "students": 14798
+    },
+    {
+      "step": "Master's applications",
+      "applications": 50852,
+      "students": 13927
+    },
+    {
+      "step": "Valid scores on the current GRE scale",
+      "applications": 27340,
+      "students": 7562
+    },
+    {
+      "step": "Valid TOEFL score and grade",
+      "applications": 23742,
+      "students": 6234
+    }
+  ],
+  "students": 6234,
+  "applications": 23742,
+  "universities": 54,
+  "admission_rate": 0.4869850897144301,
+  "train": 18749,
+  "test": 4993,
+  "train_students": 4987,
+  "test_students": 1247,
+  "median": {
+    "gre_verbal": 153.0,
+    "gre_quant": 163.0,
+    "toefl": 106.0
+  },
+  "research_share": 0.04154635867821623,
+  "rates": {
+    "University of Texas Austin": 0.1345707656612529,
+    "University of California San Diego": 0.19218241042345277,
+    "University of California Los Angeles": 0.21674876847290642,
+    "Georgia Institute of Technology": 0.22259887005649717,
+    "University of Illinois Urbana-Champaign": 0.2479108635097493,
+    "University of Wisconsin Madison": 0.24883720930232558,
+    "University of California Irvine": 0.25733634311512416,
+    "Purdue University": 0.27380952380952384,
+    "University of Massachusetts Amherst": 0.2853107344632768,
+    "University of Pennsylvania": 0.30434782608695654,
+    "University of Minnesota Twin Cities": 0.3132075471698113,
+    "Virginia Polytechnic Institute and State University": 0.32107843137254904,
+    "Ohio State University Columbus": 0.32808398950131235,
+    "Texas A and M University College Station": 0.3369447453954496,
+    "University of Michigan Ann Arbor": 0.33739837398373984,
+    "Cornell University": 0.38461538461538464,
+    "SUNY Stony Brook": 0.4024390243902439,
+    "North Carolina State University": 0.40935297885970534,
+    "Rutgers University New Brunswick/Piscataway": 0.4100418410041841,
+    "University of Florida": 0.4279877425944842,
+    "University of Colorado Boulder": 0.45375722543352603,
+    "Clemson University": 0.48055555555555557,
+    "University of Washington": 0.5,
+    "University of Utah": 0.5102040816326531,
+    "University of Maryland College Park": 0.5350877192982456,
+    "University of Arizona": 0.5825,
+    "Carnegie Mellon University": 0.5888689407540395,
+    "University of Illinois Chicago": 0.6070287539936102,
+    "SUNY Buffalo": 0.6131650135256989,
+    "Arizona State University": 0.6205652435357787,
+    "Northeastern University": 0.6425661914460286,
+    "University of Cincinnati": 0.6483050847457628,
+    "Syracuse University": 0.6484641638225256,
+    "University of North Carolina Charlotte": 0.6655052264808362,
+    "University of Southern California": 0.6915367483296214,
+    "University of Texas Dallas": 0.7032218091697645,
+    "University of Texas Arlington": 0.7645833333333333
+  },
+  "majority_accuracy": 0.5199278990586822,
+  "models": [
+    {
+      "name": "Random Forest",
+      "params": {
+        "max_depth": 12,
+        "max_features": 0.5,
+        "min_samples_leaf": 20
+      },
+      "cv_auc": 0.7646280205607583,
+      "test_auc": 0.7744477720931338,
+      "accuracy": 0.7037852994191869,
+      "f1": 0.6978549540347293,
+      "within_auc": 0.6861808010957684,
+      "interval": [
+        0.7610503753624255,
+        0.7879547820132223
+      ]
+    },
+    {
+      "name": "Logistic Regression (L1)",
+      "params": {
+        "C": 0.1
+      },
+      "cv_auc": 0.755299492552768,
+      "test_auc": 0.7584065983866581,
+      "accuracy": 0.6947726817544563,
+      "f1": 0.6795626576955425,
+      "within_auc": 0.6680537577846398,
+      "interval": [
+        0.7446300589557121,
+        0.7726564614881585
+      ],
+      "gain_of_best": [
+        0.010087425584285468,
+        0.021237275780348168
+      ]
+    },
+    {
+      "name": "Logistic Regression",
+      "params": {
+        "fit_intercept": true
+      },
+      "cv_auc": 0.7552600976161524,
+      "test_auc": 0.758562963591495,
+      "accuracy": 0.6947726817544563,
+      "f1": 0.6788874841972187,
+      "within_auc": 0.6684178342027497,
+      "interval": [
+        0.7447253051562811,
+        0.772842993685912
+      ],
+      "gain_of_best": [
+        0.009968978385053257,
+        0.021060353082718364
+      ]
+    },
+    {
+      "name": "SVM (linear)",
+      "params": {
+        "C": 1
+      },
+      "cv_auc": 0.755124954713202,
+      "test_auc": 0.7578965231963684,
+      "accuracy": 0.692569597436411,
+      "f1": 0.6775887418609536,
+      "within_auc": 0.6679481071390483,
+      "interval": [
+        0.7441693715209949,
+        0.7720982817071447
+      ],
+      "gain_of_best": [
+        0.01078303640692385,
+        0.021659440736431484
+      ]
+    },
+    {
+      "name": "ANN",
+      "params": {
+        "alpha": 0.01,
+        "hidden_layer_sizes": [
+          64,
+          32
+        ]
+      },
+      "cv_auc": 0.7544381214453794,
+      "test_auc": 0.7638785770348528,
+      "accuracy": 0.7001802523532946,
+      "f1": 0.6841105718506014,
+      "within_auc": 0.6804301246116036,
+      "interval": [
+        0.7503881042829634,
+        0.7776139188989836
+      ],
+      "gain_of_best": [
+        0.005222882012258465,
+        0.01563157689633969
+      ]
+    },
+    {
+      "name": "Decision Tree",
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 100
+      },
+      "cv_auc": 0.7479868789888828,
+      "test_auc": 0.7530484786774428,
+      "accuracy": 0.6853595033046265,
+      "f1": 0.6752119082075667,
+      "within_auc": 0.6589564989085989,
+      "interval": [
+        0.739732114791326,
+        0.7671956023245203
+      ],
+      "gain_of_best": [
+        0.016101032305722587,
+        0.02682916709793983
+      ]
+    },
+    {
+      "name": "KNN",
+      "params": {
+        "n_neighbors": 100,
+        "weights": "distance"
+      },
+      "cv_auc": 0.7440404322762679,
+      "test_auc": 0.7507864864465275,
+      "accuracy": 0.6881634288003204,
+      "f1": 0.6743359129889145,
+      "within_auc": 0.6610954328946286,
+      "interval": [
+        0.7367770800805065,
+        0.7644718293591448
+      ],
+      "gain_of_best": [
+        0.017153684613348718,
+        0.02999616914274385
+      ]
+    }
+  ],
+  "selected": "Random Forest",
+  "within_universities": 41,
+  "ablation": {
+    "University only": {
+      "auc": 0.6913552540315868,
+      "accuracy": 0.6491087522531545
+    },
+    "Profile only": {
+      "auc": 0.5840794026688472,
+      "accuracy": 0.5589825756058482
+    },
+    "Both": {
+      "auc": 0.758562963591495,
+      "accuracy": 0.6947726817544563
+    }
+  },
+  "auc_drop": [
+    {
+      "feature": "university",
+      "label": "University applied to",
+      "auc_drop": 0.23140699998650066
+    },
+    {
+      "feature": "grade",
+      "label": "Undergraduate grade",
+      "auc_drop": 0.0621317462827506
+    },
+    {
+      "feature": "gre_quant",
+      "label": "GRE quantitative",
+      "auc_drop": 0.028013465245784113
+    },
+    {
+      "feature": "gre_verbal",
+      "label": "GRE verbal",
+      "auc_drop": 0.009795930551350352
+    },
+    {
+      "feature": "toefl",
+      "label": "TOEFL",
+      "auc_drop": 0.008781461064903174
+    },
+    {
+      "feature": "work_months",
+      "label": "Work experience",
+      "auc_drop": 0.0049983511747155596
+    },
+    {
+      "feature": "gre_writing",
+      "label": "GRE writing",
+      "auc_drop": 0.0011248732847234043
+    },
+    {
+      "feature": "intern_months",
+      "label": "Internships",
+      "auc_drop": 0.00019074385483126567
+    },
+    {
+      "feature": "research",
+      "label": "Research experience",
+      "auc_drop": 5.381582525141315e-05
+    },
+    {
+      "feature": "publication",
+      "label": "Publication",
+      "auc_drop": -5.588890967342941e-05
+    }
+  ],
+  "calibration": [
+    {
+      "from": 0.0,
+      "applications": 708,
+      "predicted": 0.1448348039584731,
+      "admitted": 0.14124293785310735
+    },
+    {
+      "from": 0.2,
+      "applications": 1143,
+      "predicted": 0.2964003914000249,
+      "admitted": 0.2782152230971129
+    },
+    {
+      "from": 0.4,
+      "applications": 1463,
+      "predicted": 0.507316558701387,
+      "admitted": 0.4894053315105947
+    },
+    {
+      "from": 0.6,
+      "applications": 1206,
+      "predicted": 0.695811028514166,
+      "admitted": 0.7014925373134329
+    },
+    {
+      "from": 0.8,
+      "applications": 473,
+      "predicted": 0.8765513043599412,
+      "admitted": 0.8816067653276956
+    }
+  ],
+  "first_model": {
+    "groups": [
+      {
+        "estimate": 0.5151008824992579,
+        "admitted": 0.40388349514563104
+      },
+      {
+        "estimate": 0.6189407900480819,
+        "admitted": 0.46303501945525294
+      },
+      {
+        "estimate": 0.678289849190593,
+        "admitted": 0.5
+      },
+      {
+        "estimate": 0.7323538986715998,
+        "admitted": 0.48443579766536965
+      },
+      {
+        "estimate": 0.8018211732126284,
+        "admitted": 0.5836575875486382
+      }
+    ],
+    "applications": 2571,
+    "auc": 0.5690785569472467,
+    "within_auc": 0.6982152429727086,
+    "mean_estimate": 0.6692413418919837,
+    "admission_rate": 0.4869700505639829,
+    "new_model_auc": 0.7765440344728193,
+    "new_model_within_auc": 0.7102392694941896
+  }
+}

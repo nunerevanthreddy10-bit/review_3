@@ -1,0 +1,8 @@
+# Serving only. The versions are fixed because the saved models must be opened with
+# the scikit-learn version that wrote them. Training extras: requirements-train.txt
+fastapi==0.170.5
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+numpy==2.4.6
+scikit-learn==1.10.0
+joblib==1.6.0

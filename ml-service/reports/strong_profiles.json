@@ -1,0 +1,201 @@
+{
+  "limit": 0.75,
+  "strong_train": 174,
+  "strong_test": 36,
+  "test": 100,
+  "majority_accuracy": 0.64,
+  "models": [
+    {
+      "name": "SVM",
+      "params": {
+        "C": 1,
+        "kernel": "linear"
+      },
+      "cv_accuracy": 0.905,
+      "accuracy": 0.91,
+      "f1": 0.88,
+      "auc": 0.9743923611111112,
+      "confusion": [
+        [
+          58,
+          6
+        ],
+        [
+          3,
+          33
+        ]
+      ],
+      "repeated_accuracy": 0.8983999999999999
+    },
+    {
+      "name": "Random Forest",
+      "params": {
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "cv_accuracy": 0.8975,
+      "accuracy": 0.9,
+      "f1": 0.868421052631579,
+      "auc": 0.97265625,
+      "confusion": [
+        [
+          57,
+          7
+        ],
+        [
+          3,
+          33
+        ]
+      ],
+      "repeated_accuracy": 0.8892
+    },
+    {
+      "name": "Logistic Regression (L1)",
+      "params": {
+        "C": 0.1
+      },
+      "cv_accuracy": 0.8950000000000001,
+      "accuracy": 0.88,
+      "f1": 0.8461538461538461,
+      "auc": 0.9743923611111112,
+      "confusion": [
+        [
+          55,
+          9
+        ],
+        [
+          3,
+          33
+        ]
+      ],
+      "repeated_accuracy": 0.8998
+    },
+    {
+      "name": "Stacking",
+      "params": {
+        "final_estimator__C": 1
+      },
+      "cv_accuracy": 0.8950000000000001,
+      "accuracy": 0.9,
+      "f1": 0.8648648648648649,
+      "auc": 0.9657118055555556,
+      "confusion": [
+        [
+          58,
+          6
+        ],
+        [
+          4,
+          32
+        ]
+      ],
+      "repeated_accuracy": 0.89
+    },
+    {
+      "name": "Decision Tree",
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 10
+      },
+      "cv_accuracy": 0.8925000000000001,
+      "accuracy": 0.88,
+      "f1": 0.8461538461538461,
+      "auc": 0.9505208333333335,
+      "confusion": [
+        [
+          55,
+          9
+        ],
+        [
+          3,
+          33
+        ]
+      ],
+      "repeated_accuracy": 0.8852000000000001
+    },
+    {
+      "name": "ANN",
+      "params": {
+        "alpha": 1
+      },
+      "cv_accuracy": 0.8925000000000001,
+      "accuracy": 0.9,
+      "f1": 0.868421052631579,
+      "auc": 0.9752604166666667,
+      "confusion": [
+        [
+          57,
+          7
+        ],
+        [
+          3,
+          33
+        ]
+      ],
+      "repeated_accuracy": 0.8952
+    },
+    {
+      "name": "Logistic Regression",
+      "params": {
+        "C": 0.1
+      },
+      "cv_accuracy": 0.8924999999999998,
+      "accuracy": 0.89,
+      "f1": 0.8571428571428571,
+      "auc": 0.9730902777777778,
+      "confusion": [
+        [
+          56,
+          8
+        ],
+        [
+          3,
+          33
+        ]
+      ],
+      "repeated_accuracy": 0.8947999999999999
+    },
+    {
+      "name": "KNN",
+      "params": {
+        "n_neighbors": 25
+      },
+      "cv_accuracy": 0.89,
+      "accuracy": 0.88,
+      "f1": 0.8421052631578947,
+      "auc": 0.9622395833333333,
+      "confusion": [
+        [
+          56,
+          8
+        ],
+        [
+          4,
+          32
+        ]
+      ],
+      "repeated_accuracy": 0.892
+    },
+    {
+      "name": "Naive Bayes",
+      "params": {
+        "var_smoothing": 1e-09
+      },
+      "cv_accuracy": 0.8775000000000001,
+      "accuracy": 0.88,
+      "f1": 0.8421052631578947,
+      "auc": 0.9761284722222222,
+      "confusion": [
+        [
+          56,
+          8
+        ],
+        [
+          4,
+          32
+        ]
+      ],
+      "repeated_accuracy": 0.8866
+    }
+  ]
+}

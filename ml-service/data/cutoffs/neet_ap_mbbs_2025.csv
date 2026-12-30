@@ -1,0 +1,363 @@
+exam,exam_label,year,round,college_code,college,place,course_code,course,region,category,gender,closing_rank
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AMCV,Andhra Medical College,Visakhapatnam,MBBS,MBBS,AU,BC-A,Any,24508
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AMCV,Andhra Medical College,Visakhapatnam,MBBS,MBBS,AU,BC-B,Any,28286
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AMCV,Andhra Medical College,Visakhapatnam,MBBS,MBBS,AU,BC-E,Any,71724
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AMCV,Andhra Medical College,Visakhapatnam,MBBS,MBBS,AU,EWS,Any,30801
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AMCV,Andhra Medical College,Visakhapatnam,MBBS,MBBS,AU,OC,Any,18927
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AMCV,Andhra Medical College,Visakhapatnam,MBBS,MBBS,AU,SC-1,Any,131192
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AMCV,Andhra Medical College,Visakhapatnam,MBBS,MBBS,AU,SC-2,Any,67186
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AMCV,Andhra Medical College,Visakhapatnam,MBBS,MBBS,AU,SC-3,Any,57586
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AMCV,Andhra Medical College,Visakhapatnam,MBBS,MBBS,AU,ST,Any,135786
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ASRA,Alluri Seetharama Raju Academy of Medical Sciences,Eluru,MBBS,MBBS,AU,BC-A,Any,78554
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ASRA,Alluri Seetharama Raju Academy of Medical Sciences,Eluru,MBBS,MBBS,AU,BC-B,Any,95657
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ASRA,Alluri Seetharama Raju Academy of Medical Sciences,Eluru,MBBS,MBBS,AU,BC-C,Any,66027
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ASRA,Alluri Seetharama Raju Academy of Medical Sciences,Eluru,MBBS,MBBS,AU,BC-D,Any,61001
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ASRA,Alluri Seetharama Raju Academy of Medical Sciences,Eluru,MBBS,MBBS,AU,BC-E,Any,155809
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ASRA,Alluri Seetharama Raju Academy of Medical Sciences,Eluru,MBBS,MBBS,AU,OC,Any,53795
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ASRA,Alluri Seetharama Raju Academy of Medical Sciences,Eluru,MBBS,MBBS,AU,SC-1,Any,258604
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ASRA,Alluri Seetharama Raju Academy of Medical Sciences,Eluru,MBBS,MBBS,AU,SC-2,Any,156888
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ASRA,Alluri Seetharama Raju Academy of Medical Sciences,Eluru,MBBS,MBBS,AU,SC-3,Any,148422
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ASRA,Alluri Seetharama Raju Academy of Medical Sciences,Eluru,MBBS,MBBS,AU,ST,Any,224452
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GEMS,Great Eastern Medical School and Hospital ,Srikakulam,MBBS,MBBS,AU,BC-A,Any,104958
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GEMS,Great Eastern Medical School and Hospital ,Srikakulam,MBBS,MBBS,AU,BC-B,Any,122390
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GEMS,Great Eastern Medical School and Hospital ,Srikakulam,MBBS,MBBS,AU,BC-C,Any,99584
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GEMS,Great Eastern Medical School and Hospital ,Srikakulam,MBBS,MBBS,AU,BC-D,Any,74974
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GEMS,Great Eastern Medical School and Hospital ,Srikakulam,MBBS,MBBS,AU,BC-E,Any,195265
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GEMS,Great Eastern Medical School and Hospital ,Srikakulam,MBBS,MBBS,AU,OC,Any,60917
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GEMS,Great Eastern Medical School and Hospital ,Srikakulam,MBBS,MBBS,AU,SC-1,Any,318864
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GEMS,Great Eastern Medical School and Hospital ,Srikakulam,MBBS,MBBS,AU,SC-2,Any,175300
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GEMS,Great Eastern Medical School and Hospital ,Srikakulam,MBBS,MBBS,AU,SC-3,Any,156364
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GEMS,Great Eastern Medical School and Hospital ,Srikakulam,MBBS,MBBS,AU,ST,Any,242510
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCE,Dr. Yellapragada Subbarao Government Medical College,Eluru,MBBS,MBBS,AU,BC-A,Any,67508
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCE,Dr. Yellapragada Subbarao Government Medical College,Eluru,MBBS,MBBS,AU,BC-B,Any,76625
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCE,Dr. Yellapragada Subbarao Government Medical College,Eluru,MBBS,MBBS,AU,BC-E,Any,139221
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCE,Dr. Yellapragada Subbarao Government Medical College,Eluru,MBBS,MBBS,AU,OC,Any,50377
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCE,Dr. Yellapragada Subbarao Government Medical College,Eluru,MBBS,MBBS,AU,SC-1,Any,179784
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCE,Dr. Yellapragada Subbarao Government Medical College,Eluru,MBBS,MBBS,AU,SC-2,Any,148970
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCE,Dr. Yellapragada Subbarao Government Medical College,Eluru,MBBS,MBBS,AU,SC-3,Any,122928
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCE,Dr. Yellapragada Subbarao Government Medical College,Eluru,MBBS,MBBS,AU,ST,Any,199723
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCG,Guntur Medical College,Guntur,MBBS,MBBS,AU,BC-A,Any,43203
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCG,Guntur Medical College,Guntur,MBBS,MBBS,AU,BC-B,Any,34331
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCG,Guntur Medical College,Guntur,MBBS,MBBS,AU,BC-C,Any,46419
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCG,Guntur Medical College,Guntur,MBBS,MBBS,AU,BC-E,Any,79443
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCG,Guntur Medical College,Guntur,MBBS,MBBS,AU,EWS,Any,34577
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCG,Guntur Medical College,Guntur,MBBS,MBBS,AU,OC,Any,25835
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCG,Guntur Medical College,Guntur,MBBS,MBBS,AU,SC-1,Any,142315
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCG,Guntur Medical College,Guntur,MBBS,MBBS,AU,SC-2,Any,83631
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCG,Guntur Medical College,Guntur,MBBS,MBBS,AU,SC-3,Any,76918
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCG,Guntur Medical College,Guntur,MBBS,MBBS,AU,ST,Any,157988
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCM,Sri Pingali Venkaiah Government Medical College,Machilipatnam,MBBS,MBBS,AU,BC-A,Any,68141
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCM,Sri Pingali Venkaiah Government Medical College,Machilipatnam,MBBS,MBBS,AU,BC-B,Any,83556
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCM,Sri Pingali Venkaiah Government Medical College,Machilipatnam,MBBS,MBBS,AU,BC-C,Any,59787
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCM,Sri Pingali Venkaiah Government Medical College,Machilipatnam,MBBS,MBBS,AU,BC-E,Any,142424
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCM,Sri Pingali Venkaiah Government Medical College,Machilipatnam,MBBS,MBBS,AU,OC,Any,51589
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCM,Sri Pingali Venkaiah Government Medical College,Machilipatnam,MBBS,MBBS,AU,SC-2,Any,142433
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCM,Sri Pingali Venkaiah Government Medical College,Machilipatnam,MBBS,MBBS,AU,SC-3,Any,127974
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCM,Sri Pingali Venkaiah Government Medical College,Machilipatnam,MBBS,MBBS,AU,ST,Any,206142
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCO,Government Medical College,Ongole,MBBS,MBBS,AU,BC-A,Any,56954
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCO,Government Medical College,Ongole,MBBS,MBBS,AU,BC-B,Any,63654
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCO,Government Medical College,Ongole,MBBS,MBBS,AU,BC-C,Any,46356
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCO,Government Medical College,Ongole,MBBS,MBBS,AU,BC-E,Any,129403
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCO,Government Medical College,Ongole,MBBS,MBBS,AU,EWS,Any,49373
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCO,Government Medical College,Ongole,MBBS,MBBS,AU,OC,Any,41089
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCO,Government Medical College,Ongole,MBBS,MBBS,AU,SC-1,Any,204094
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCO,Government Medical College,Ongole,MBBS,MBBS,AU,SC-2,Any,126507
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCO,Government Medical College,Ongole,MBBS,MBBS,AU,SC-3,Any,132156
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCO,Government Medical College,Ongole,MBBS,MBBS,AU,ST,Any,185553
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCP,Government Medical College,Paderu,MBBS,MBBS,AU,BC-A,Any,70123
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCP,Government Medical College,Paderu,MBBS,MBBS,AU,BC-B,Any,87010
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCP,Government Medical College,Paderu,MBBS,MBBS,AU,BC-E,Any,150905
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCP,Government Medical College,Paderu,MBBS,MBBS,AU,OC,Any,52618
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCP,Government Medical College,Paderu,MBBS,MBBS,AU,SC-2,Any,147613
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCP,Government Medical College,Paderu,MBBS,MBBS,AU,SC-3,Any,137301
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCP,Government Medical College,Paderu,MBBS,MBBS,AU,ST,Any,199664
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCR,Government Medical College,Rajamahendravaram,MBBS,MBBS,AU,BC-A,Any,62151
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCR,Government Medical College,Rajamahendravaram,MBBS,MBBS,AU,BC-B,Any,69951
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCR,Government Medical College,Rajamahendravaram,MBBS,MBBS,AU,BC-C,Any,57658
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCR,Government Medical College,Rajamahendravaram,MBBS,MBBS,AU,BC-E,Any,142429
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCR,Government Medical College,Rajamahendravaram,MBBS,MBBS,AU,OC,Any,47500
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCR,Government Medical College,Rajamahendravaram,MBBS,MBBS,AU,SC-1,Any,191480
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCR,Government Medical College,Rajamahendravaram,MBBS,MBBS,AU,SC-2,Any,139798
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCR,Government Medical College,Rajamahendravaram,MBBS,MBBS,AU,SC-3,Any,126291
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCR,Government Medical College,Rajamahendravaram,MBBS,MBBS,AU,ST,Any,195986
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCS,"Government Medical College,Srikakulam",,MBBS,MBBS,AU,BC-A,Any,55399
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCS,"Government Medical College,Srikakulam",,MBBS,MBBS,AU,BC-B,Any,75910
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCS,"Government Medical College,Srikakulam",,MBBS,MBBS,AU,BC-C,Any,60024
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCS,"Government Medical College,Srikakulam",,MBBS,MBBS,AU,BC-E,Any,143981
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCS,"Government Medical College,Srikakulam",,MBBS,MBBS,AU,OC,Any,41147
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCS,"Government Medical College,Srikakulam",,MBBS,MBBS,AU,SC-1,Any,149567
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCS,"Government Medical College,Srikakulam",,MBBS,MBBS,AU,SC-2,Any,135977
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCS,"Government Medical College,Srikakulam",,MBBS,MBBS,AU,SC-3,Any,134334
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCS,"Government Medical College,Srikakulam",,MBBS,MBBS,AU,ST,Any,199116
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCV,Government Medical College,Vizianagaram,MBBS,MBBS,AU,BC-A,Any,67247
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCV,Government Medical College,Vizianagaram,MBBS,MBBS,AU,BC-B,Any,81826
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCV,Government Medical College,Vizianagaram,MBBS,MBBS,AU,BC-C,Any,58955
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCV,Government Medical College,Vizianagaram,MBBS,MBBS,AU,BC-D,Any,47200
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCV,Government Medical College,Vizianagaram,MBBS,MBBS,AU,BC-E,Any,149180
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCV,Government Medical College,Vizianagaram,MBBS,MBBS,AU,OC,Any,46329
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCV,Government Medical College,Vizianagaram,MBBS,MBBS,AU,SC-1,Any,211106
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCV,Government Medical College,Vizianagaram,MBBS,MBBS,AU,SC-2,Any,147527
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCV,Government Medical College,Vizianagaram,MBBS,MBBS,AU,SC-3,Any,136781
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCV,Government Medical College,Vizianagaram,MBBS,MBBS,AU,ST,Any,201710
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GSLR,GSL Medical College,Rajamahendravaram,MBBS,MBBS,AU,BC-A,Any,87393
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GSLR,GSL Medical College,Rajamahendravaram,MBBS,MBBS,AU,BC-B,Any,98264
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GSLR,GSL Medical College,Rajamahendravaram,MBBS,MBBS,AU,BC-C,Any,67541
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GSLR,GSL Medical College,Rajamahendravaram,MBBS,MBBS,AU,BC-D,Any,63215
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GSLR,GSL Medical College,Rajamahendravaram,MBBS,MBBS,AU,BC-E,Any,163777
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GSLR,GSL Medical College,Rajamahendravaram,MBBS,MBBS,AU,OC,Any,54262
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GSLR,GSL Medical College,Rajamahendravaram,MBBS,MBBS,AU,SC-1,Any,343454
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GSLR,GSL Medical College,Rajamahendravaram,MBBS,MBBS,AU,SC-2,Any,168577
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GSLR,GSL Medical College,Rajamahendravaram,MBBS,MBBS,AU,SC-3,Any,151287
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GSLR,GSL Medical College,Rajamahendravaram,MBBS,MBBS,AU,ST,Any,215665
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GVPT,Gayatri Vidya Parishad Inst. of Health Care and Medical Technology,Visakhapatnam,MBBS,MBBS,AU,BC-A,Any,103239
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GVPT,Gayatri Vidya Parishad Inst. of Health Care and Medical Technology,Visakhapatnam,MBBS,MBBS,AU,BC-B,Any,124374
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GVPT,Gayatri Vidya Parishad Inst. of Health Care and Medical Technology,Visakhapatnam,MBBS,MBBS,AU,BC-D,Any,75545
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GVPT,Gayatri Vidya Parishad Inst. of Health Care and Medical Technology,Visakhapatnam,MBBS,MBBS,AU,BC-E,Any,193289
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GVPT,Gayatri Vidya Parishad Inst. of Health Care and Medical Technology,Visakhapatnam,MBBS,MBBS,AU,OC,Any,68290
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GVPT,Gayatri Vidya Parishad Inst. of Health Care and Medical Technology,Visakhapatnam,MBBS,MBBS,AU,SC-1,Any,321241
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GVPT,Gayatri Vidya Parishad Inst. of Health Care and Medical Technology,Visakhapatnam,MBBS,MBBS,AU,SC-2,Any,192976
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GVPT,Gayatri Vidya Parishad Inst. of Health Care and Medical Technology,Visakhapatnam,MBBS,MBBS,AU,SC-3,Any,163421
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GVPT,Gayatri Vidya Parishad Inst. of Health Care and Medical Technology,Visakhapatnam,MBBS,MBBS,AU,ST,Any,247984
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KATR,Katuri Medical College and Hospital,Guntur,MBBS,MBBS,AU,BC-A,Any,94918
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KATR,Katuri Medical College and Hospital,Guntur,MBBS,MBBS,AU,BC-B,Any,102635
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KATR,Katuri Medical College and Hospital,Guntur,MBBS,MBBS,AU,BC-C,Any,78428
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KATR,Katuri Medical College and Hospital,Guntur,MBBS,MBBS,AU,BC-D,Any,74846
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KATR,Katuri Medical College and Hospital,Guntur,MBBS,MBBS,AU,BC-E,Any,152104
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KATR,Katuri Medical College and Hospital,Guntur,MBBS,MBBS,AU,OC,Any,57077
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KATR,Katuri Medical College and Hospital,Guntur,MBBS,MBBS,AU,SC-1,Any,320128
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KATR,Katuri Medical College and Hospital,Guntur,MBBS,MBBS,AU,SC-2,Any,174017
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KATR,Katuri Medical College and Hospital,Guntur,MBBS,MBBS,AU,SC-3,Any,157922
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KATR,Katuri Medical College and Hospital,Guntur,MBBS,MBBS,AU,ST,Any,231182
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KONA,Konaseema Institute of Medical Sciences and Research Foundation ,Amalapuram,MBBS,MBBS,AU,BC-A,Any,97120
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KONA,Konaseema Institute of Medical Sciences and Research Foundation ,Amalapuram,MBBS,MBBS,AU,BC-B,Any,111687
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KONA,Konaseema Institute of Medical Sciences and Research Foundation ,Amalapuram,MBBS,MBBS,AU,BC-C,Any,107388
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KONA,Konaseema Institute of Medical Sciences and Research Foundation ,Amalapuram,MBBS,MBBS,AU,BC-D,Any,75627
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KONA,Konaseema Institute of Medical Sciences and Research Foundation ,Amalapuram,MBBS,MBBS,AU,BC-E,Any,173504
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KONA,Konaseema Institute of Medical Sciences and Research Foundation ,Amalapuram,MBBS,MBBS,AU,OC,Any,60785
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KONA,Konaseema Institute of Medical Sciences and Research Foundation ,Amalapuram,MBBS,MBBS,AU,SC-1,Any,315087
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KONA,Konaseema Institute of Medical Sciences and Research Foundation ,Amalapuram,MBBS,MBBS,AU,SC-2,Any,192447
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KONA,Konaseema Institute of Medical Sciences and Research Foundation ,Amalapuram,MBBS,MBBS,AU,SC-3,Any,158365
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KONA,Konaseema Institute of Medical Sciences and Research Foundation ,Amalapuram,MBBS,MBBS,AU,ST,Any,247909
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,MAHA,Maharaja Institute of Medical Sciences,Vizianagaram,MBBS,MBBS,AU,BC-A,Any,104702
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,MAHA,Maharaja Institute of Medical Sciences,Vizianagaram,MBBS,MBBS,AU,BC-B,Any,123801
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,MAHA,Maharaja Institute of Medical Sciences,Vizianagaram,MBBS,MBBS,AU,BC-C,Any,91398
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,MAHA,Maharaja Institute of Medical Sciences,Vizianagaram,MBBS,MBBS,AU,BC-D,Any,76272
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,MAHA,Maharaja Institute of Medical Sciences,Vizianagaram,MBBS,MBBS,AU,BC-E,Any,195041
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,MAHA,Maharaja Institute of Medical Sciences,Vizianagaram,MBBS,MBBS,AU,OC,Any,62357
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,MAHA,Maharaja Institute of Medical Sciences,Vizianagaram,MBBS,MBBS,AU,SC-1,Any,384306
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,MAHA,Maharaja Institute of Medical Sciences,Vizianagaram,MBBS,MBBS,AU,SC-2,Any,194299
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,MAHA,Maharaja Institute of Medical Sciences,Vizianagaram,MBBS,MBBS,AU,SC-3,Any,163034
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,MAHA,Maharaja Institute of Medical Sciences,Vizianagaram,MBBS,MBBS,AU,ST,Any,249639
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NIMR,Nimra Institute of Medical Sciences,Vijayawada,MBBS,MBBS,AU,Minority,Any,244155
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRIM,NRI Medical College,Chinnakakani,MBBS,MBBS,AU,BC-A,Any,65380
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRIM,NRI Medical College,Chinnakakani,MBBS,MBBS,AU,BC-B,Any,89788
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRIM,NRI Medical College,Chinnakakani,MBBS,MBBS,AU,BC-C,Any,61286
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRIM,NRI Medical College,Chinnakakani,MBBS,MBBS,AU,BC-E,Any,129198
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRIM,NRI Medical College,Chinnakakani,MBBS,MBBS,AU,OC,Any,49363
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRIM,NRI Medical College,Chinnakakani,MBBS,MBBS,AU,SC-1,Any,337051
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRIM,NRI Medical College,Chinnakakani,MBBS,MBBS,AU,SC-2,Any,159018
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRIM,NRI Medical College,Chinnakakani,MBBS,MBBS,AU,SC-3,Any,141091
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRIM,NRI Medical College,Chinnakakani,MBBS,MBBS,AU,ST,Any,208272
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRVP,NRI Institute of Medical Sciences,Visakhapatnam,MBBS,MBBS,AU,BC-A,Any,101421
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRVP,NRI Institute of Medical Sciences,Visakhapatnam,MBBS,MBBS,AU,BC-B,Any,125029
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRVP,NRI Institute of Medical Sciences,Visakhapatnam,MBBS,MBBS,AU,BC-C,Any,99637
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRVP,NRI Institute of Medical Sciences,Visakhapatnam,MBBS,MBBS,AU,BC-D,Any,77809
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRVP,NRI Institute of Medical Sciences,Visakhapatnam,MBBS,MBBS,AU,BC-E,Any,204248
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRVP,NRI Institute of Medical Sciences,Visakhapatnam,MBBS,MBBS,AU,OC,Any,67635
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRVP,NRI Institute of Medical Sciences,Visakhapatnam,MBBS,MBBS,AU,SC-1,Any,233123
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRVP,NRI Institute of Medical Sciences,Visakhapatnam,MBBS,MBBS,AU,SC-2,Any,195970
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRVP,NRI Institute of Medical Sciences,Visakhapatnam,MBBS,MBBS,AU,SC-3,Any,164970
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NRVP,NRI Institute of Medical Sciences,Visakhapatnam,MBBS,MBBS,AU,ST,Any,240033
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PSIM,Dr. Pinnamaneni Siddhartha Institute of Medical Sciences,Gannavaram,MBBS,MBBS,AU,BC-A,Any,90348
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PSIM,Dr. Pinnamaneni Siddhartha Institute of Medical Sciences,Gannavaram,MBBS,MBBS,AU,BC-B,Any,99889
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PSIM,Dr. Pinnamaneni Siddhartha Institute of Medical Sciences,Gannavaram,MBBS,MBBS,AU,BC-C,Any,67575
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PSIM,Dr. Pinnamaneni Siddhartha Institute of Medical Sciences,Gannavaram,MBBS,MBBS,AU,BC-D,Any,66193
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PSIM,Dr. Pinnamaneni Siddhartha Institute of Medical Sciences,Gannavaram,MBBS,MBBS,AU,BC-E,Any,147860
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PSIM,Dr. Pinnamaneni Siddhartha Institute of Medical Sciences,Gannavaram,MBBS,MBBS,AU,OC,Any,55012
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PSIM,Dr. Pinnamaneni Siddhartha Institute of Medical Sciences,Gannavaram,MBBS,MBBS,AU,SC-1,Any,273100
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PSIM,Dr. Pinnamaneni Siddhartha Institute of Medical Sciences,Gannavaram,MBBS,MBBS,AU,SC-2,Any,163198
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PSIM,Dr. Pinnamaneni Siddhartha Institute of Medical Sciences,Gannavaram,MBBS,MBBS,AU,SC-3,Any,151275
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PSIM,Dr. Pinnamaneni Siddhartha Institute of Medical Sciences,Gannavaram,MBBS,MBBS,AU,ST,Any,226931
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,RMCK,Rangaraya Medical College,Kakinada,MBBS,MBBS,AU,BC-A,Any,42864
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,RMCK,Rangaraya Medical College,Kakinada,MBBS,MBBS,AU,BC-B,Any,46549
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,RMCK,Rangaraya Medical College,Kakinada,MBBS,MBBS,AU,BC-C,Any,51652
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,RMCK,Rangaraya Medical College,Kakinada,MBBS,MBBS,AU,BC-E,Any,115178
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,RMCK,Rangaraya Medical College,Kakinada,MBBS,MBBS,AU,EWS,Any,36762
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,RMCK,Rangaraya Medical College,Kakinada,MBBS,MBBS,AU,OC,Any,26916
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,RMCK,Rangaraya Medical College,Kakinada,MBBS,MBBS,AU,SC-1,Any,141391
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,RMCK,Rangaraya Medical College,Kakinada,MBBS,MBBS,AU,SC-2,Any,119839
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,RMCK,Rangaraya Medical College,Kakinada,MBBS,MBBS,AU,SC-3,Any,91471
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,RMCK,Rangaraya Medical College,Kakinada,MBBS,MBBS,AU,ST,Any,171917
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,BC-A,Any,86446
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,BC-B,Any,69956
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,BC-C,Any,131631
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,BC-D,Any,67996
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,BC-E,Any,96129
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,EWS,Any,63716
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,OC,Any,46459
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,SC-1,Any,147865
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,SC-2,Any,154054
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,SC-3,Any,119883
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,ACSR,ACSR Government Medical College,Nellore,MBBS,MBBS,SVU,ST,Any,192543
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AGMP,Anna Gowri Medical College and Hospital,Parameshwaramangalam,MBBS,MBBS,SVU,BC-A,Any,132447
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AGMP,Anna Gowri Medical College and Hospital,Parameshwaramangalam,MBBS,MBBS,SVU,BC-B,Any,128287
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AGMP,Anna Gowri Medical College and Hospital,Parameshwaramangalam,MBBS,MBBS,SVU,BC-C,Any,154753
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AGMP,Anna Gowri Medical College and Hospital,Parameshwaramangalam,MBBS,MBBS,SVU,BC-D,Any,137559
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AGMP,Anna Gowri Medical College and Hospital,Parameshwaramangalam,MBBS,MBBS,SVU,BC-E,Any,129036
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AGMP,Anna Gowri Medical College and Hospital,Parameshwaramangalam,MBBS,MBBS,SVU,OC,Any,89899
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AGMP,Anna Gowri Medical College and Hospital,Parameshwaramangalam,MBBS,MBBS,SVU,SC-1,Any,196079
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AGMP,Anna Gowri Medical College and Hospital,Parameshwaramangalam,MBBS,MBBS,SVU,SC-2,Any,197070
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AGMP,Anna Gowri Medical College and Hospital,Parameshwaramangalam,MBBS,MBBS,SVU,SC-3,Any,181830
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,AGMP,Anna Gowri Medical College and Hospital,Parameshwaramangalam,MBBS,MBBS,SVU,ST,Any,259731
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,APLC,Apollo Institute of Medical Sciences and Research,Chittoor,MBBS,MBBS,SVU,BC-A,Any,115919
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,APLC,Apollo Institute of Medical Sciences and Research,Chittoor,MBBS,MBBS,SVU,BC-B,Any,112261
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,APLC,Apollo Institute of Medical Sciences and Research,Chittoor,MBBS,MBBS,SVU,BC-C,Any,146543
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,APLC,Apollo Institute of Medical Sciences and Research,Chittoor,MBBS,MBBS,SVU,BC-D,Any,114854
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,APLC,Apollo Institute of Medical Sciences and Research,Chittoor,MBBS,MBBS,SVU,BC-E,Any,113784
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,APLC,Apollo Institute of Medical Sciences and Research,Chittoor,MBBS,MBBS,SVU,OC,Any,71402
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,APLC,Apollo Institute of Medical Sciences and Research,Chittoor,MBBS,MBBS,SVU,SC-1,Any,183520
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,APLC,Apollo Institute of Medical Sciences and Research,Chittoor,MBBS,MBBS,SVU,SC-2,Any,179371
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,APLC,Apollo Institute of Medical Sciences and Research,Chittoor,MBBS,MBBS,SVU,SC-3,Any,165290
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,APLC,Apollo Institute of Medical Sciences and Research,Chittoor,MBBS,MBBS,SVU,ST,Any,248235
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,BMCT,Sri Balaji Medical College Hospital and Research Institute ,"Renigunta, Tirupati",MBBS,MBBS,SVU,BC-A,Any,129272
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,BMCT,Sri Balaji Medical College Hospital and Research Institute ,"Renigunta, Tirupati",MBBS,MBBS,SVU,BC-B,Any,128562
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,BMCT,Sri Balaji Medical College Hospital and Research Institute ,"Renigunta, Tirupati",MBBS,MBBS,SVU,BC-C,Any,154309
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,BMCT,Sri Balaji Medical College Hospital and Research Institute ,"Renigunta, Tirupati",MBBS,MBBS,SVU,BC-D,Any,137376
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,BMCT,Sri Balaji Medical College Hospital and Research Institute ,"Renigunta, Tirupati",MBBS,MBBS,SVU,BC-E,Any,127649
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,BMCT,Sri Balaji Medical College Hospital and Research Institute ,"Renigunta, Tirupati",MBBS,MBBS,SVU,OC,Any,85074
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,BMCT,Sri Balaji Medical College Hospital and Research Institute ,"Renigunta, Tirupati",MBBS,MBBS,SVU,SC-1,Any,186999
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,BMCT,Sri Balaji Medical College Hospital and Research Institute ,"Renigunta, Tirupati",MBBS,MBBS,SVU,SC-2,Any,200131
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,BMCT,Sri Balaji Medical College Hospital and Research Institute ,"Renigunta, Tirupati",MBBS,MBBS,SVU,SC-3,Any,178063
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,BMCT,Sri Balaji Medical College Hospital and Research Institute ,"Renigunta, Tirupati",MBBS,MBBS,SVU,ST,Any,258576
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,FIMS,Fathima Institute of Medical Sciences,Kadapa,MBBS,MBBS,SVU,Minority,Any,146466
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCA,Government Medical College,Anantapur,MBBS,MBBS,SVU,BC-A,Any,92945
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCA,Government Medical College,Anantapur,MBBS,MBBS,SVU,BC-B,Any,80554
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCA,Government Medical College,Anantapur,MBBS,MBBS,SVU,BC-C,Any,108889
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCA,Government Medical College,Anantapur,MBBS,MBBS,SVU,BC-D,Any,85434
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCA,Government Medical College,Anantapur,MBBS,MBBS,SVU,BC-E,Any,89419
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCA,Government Medical College,Anantapur,MBBS,MBBS,SVU,OC,Any,59770
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCA,Government Medical College,Anantapur,MBBS,MBBS,SVU,SC-1,Any,154305
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCA,Government Medical College,Anantapur,MBBS,MBBS,SVU,SC-2,Any,141359
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCA,Government Medical College,Anantapur,MBBS,MBBS,SVU,SC-3,Any,151042
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCA,Government Medical College,Anantapur,MBBS,MBBS,SVU,ST,Any,208997
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,BC-A,Any,91356
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,BC-B,Any,85346
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,BC-C,Any,128391
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,BC-D,Any,85276
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,BC-E,Any,92361
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,EWS,Any,66591
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,OC,Any,57208
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,SC-1,Any,151445
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,SC-2,Any,146701
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,SC-3,Any,149102
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCK,Government Medical College,Kadapa,MBBS,MBBS,SVU,ST,Any,217346
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCN,Government Medical College,Nandyal,MBBS,MBBS,SVU,BC-A,Any,99694
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCN,Government Medical College,Nandyal,MBBS,MBBS,SVU,BC-B,Any,91145
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCN,Government Medical College,Nandyal,MBBS,MBBS,SVU,BC-C,Any,110569
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCN,Government Medical College,Nandyal,MBBS,MBBS,SVU,BC-D,Any,93961
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCN,Government Medical College,Nandyal,MBBS,MBBS,SVU,BC-E,Any,101083
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCN,Government Medical College,Nandyal,MBBS,MBBS,SVU,OC,Any,58575
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCN,Government Medical College,Nandyal,MBBS,MBBS,SVU,SC-1,Any,255101
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCN,Government Medical College,Nandyal,MBBS,MBBS,SVU,SC-2,Any,159732
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCN,Government Medical College,Nandyal,MBBS,MBBS,SVU,SC-3,Any,152547
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,GMCN,Government Medical College,Nandyal,MBBS,MBBS,SVU,ST,Any,226970
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,BC-A,Any,37229
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,BC-B,Any,40230
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,BC-C,Any,69571
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,BC-D,Any,41021
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,BC-E,Any,37368
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,EWS,Any,39103
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,OC,Any,26568
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,SC-1,Any,508851
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,SC-2,Any,86458
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,SC-3,Any,83728
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,KMCK,Kurnool Medical College,Kurnool,MBBS,MBBS,SVU,ST,Any,148151
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NARN,Narayana Medical College,Nellore,MBBS,MBBS,SVU,BC-A,Any,108802
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NARN,Narayana Medical College,Nellore,MBBS,MBBS,SVU,BC-B,Any,102774
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NARN,Narayana Medical College,Nellore,MBBS,MBBS,SVU,BC-C,Any,142346
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NARN,Narayana Medical College,Nellore,MBBS,MBBS,SVU,BC-D,Any,102746
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NARN,Narayana Medical College,Nellore,MBBS,MBBS,SVU,BC-E,Any,111659
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NARN,Narayana Medical College,Nellore,MBBS,MBBS,SVU,OC,Any,68517
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NARN,Narayana Medical College,Nellore,MBBS,MBBS,SVU,SC-1,Any,179377
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NARN,Narayana Medical College,Nellore,MBBS,MBBS,SVU,SC-2,Any,183356
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NARN,Narayana Medical College,Nellore,MBBS,MBBS,SVU,SC-3,Any,163551
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,NARN,Narayana Medical College,Nellore,MBBS,MBBS,SVU,ST,Any,241661
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,BC-A,Any,107030
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,BC-B,Any,92771
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,BC-C,Any,134125
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,BC-D,Any,89319
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,BC-E,Any,106430
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,EWS,Any,76139
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,OC,Any,62713
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,SC-1,Any,163241
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,SC-2,Any,181225
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,SC-3,Any,161323
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PADT,Sri Padmavathi Medical College for Women,Tirupati (under SVIMS),MBBS,MBBS,SVU,ST,Any,229081
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PESK,P.E.S. Institute of Medical Sciences and Research,Kuppam,MBBS,MBBS,SVU,BC-A,Any,116450
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PESK,P.E.S. Institute of Medical Sciences and Research,Kuppam,MBBS,MBBS,SVU,BC-B,Any,112142
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PESK,P.E.S. Institute of Medical Sciences and Research,Kuppam,MBBS,MBBS,SVU,BC-C,Any,149403
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PESK,P.E.S. Institute of Medical Sciences and Research,Kuppam,MBBS,MBBS,SVU,BC-D,Any,116238
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PESK,P.E.S. Institute of Medical Sciences and Research,Kuppam,MBBS,MBBS,SVU,BC-E,Any,120588
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PESK,P.E.S. Institute of Medical Sciences and Research,Kuppam,MBBS,MBBS,SVU,OC,Any,75068
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PESK,P.E.S. Institute of Medical Sciences and Research,Kuppam,MBBS,MBBS,SVU,SC-1,Any,185103
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PESK,P.E.S. Institute of Medical Sciences and Research,Kuppam,MBBS,MBBS,SVU,SC-2,Any,185577
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PESK,P.E.S. Institute of Medical Sciences and Research,Kuppam,MBBS,MBBS,SVU,SC-3,Any,171933
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,PESK,P.E.S. Institute of Medical Sciences and Research,Kuppam,MBBS,MBBS,SVU,ST,Any,248620
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SRMC,Santhiram Medical College,Nandyal,MBBS,MBBS,SVU,BC-A,Any,118142
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SRMC,Santhiram Medical College,Nandyal,MBBS,MBBS,SVU,BC-B,Any,116507
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SRMC,Santhiram Medical College,Nandyal,MBBS,MBBS,SVU,BC-C,Any,145712
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SRMC,Santhiram Medical College,Nandyal,MBBS,MBBS,SVU,BC-D,Any,128149
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SRMC,Santhiram Medical College,Nandyal,MBBS,MBBS,SVU,BC-E,Any,121487
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SRMC,Santhiram Medical College,Nandyal,MBBS,MBBS,SVU,OC,Any,82777
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SRMC,Santhiram Medical College,Nandyal,MBBS,MBBS,SVU,SC-1,Any,185868
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SRMC,Santhiram Medical College,Nandyal,MBBS,MBBS,SVU,SC-2,Any,185601
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SRMC,Santhiram Medical College,Nandyal,MBBS,MBBS,SVU,SC-3,Any,179778
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SRMC,Santhiram Medical College,Nandyal,MBBS,MBBS,SVU,ST,Any,249870
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,BC-A,Any,58344
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,BC-B,Any,51318
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,BC-C,Any,107214
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,BC-D,Any,53641
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,BC-E,Any,61476
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,EWS,Any,48227
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,OC,Any,37897
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,SC-1,Any,117027
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,SC-2,Any,111170
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,SC-3,Any,94235
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SVMC,Sri Venkateswara Medical College,Tirupati,MBBS,MBBS,SVU,ST,Any,173851
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,VMCK,Viswabharathi Medical College,Kurnool,MBBS,MBBS,SVU,BC-A,Any,131878
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,VMCK,Viswabharathi Medical College,Kurnool,MBBS,MBBS,SVU,BC-B,Any,122490
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,VMCK,Viswabharathi Medical College,Kurnool,MBBS,MBBS,SVU,BC-C,Any,160461
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,VMCK,Viswabharathi Medical College,Kurnool,MBBS,MBBS,SVU,BC-D,Any,135566
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,VMCK,Viswabharathi Medical College,Kurnool,MBBS,MBBS,SVU,BC-E,Any,127576
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,VMCK,Viswabharathi Medical College,Kurnool,MBBS,MBBS,SVU,OC,Any,84335
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,VMCK,Viswabharathi Medical College,Kurnool,MBBS,MBBS,SVU,SC-1,Any,188419
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,VMCK,Viswabharathi Medical College,Kurnool,MBBS,MBBS,SVU,SC-2,Any,189008
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,VMCK,Viswabharathi Medical College,Kurnool,MBBS,MBBS,SVU,SC-3,Any,178145
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,VMCK,Viswabharathi Medical College,Kurnool,MBBS,MBBS,SVU,ST,Any,257940
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,APU,BC-A,Any,41309
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,APU,BC-B,Any,43760
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,APU,BC-E,Any,55513
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,APU,OC,Any,23720
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,APU,SC-2,Any,62233
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,APU,SC-3,Any,83081
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,APU,ST,Any,136573
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,AU,BC-A,Any,46451
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,AU,BC-B,Any,51672
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,AU,BC-C,Any,53402
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,AU,BC-E,Any,91337
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,AU,EWS,Any,38283
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,AU,OC,Any,29959
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,AU,SC-1,Any,144859
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,AU,SC-2,Any,120200
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,AU,SC-3,Any,99575
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,AU,ST,Any,171768
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,SVU,BC-A,Any,72786
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,SVU,BC-B,Any,58800
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,SVU,BC-C,Any,107830
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,SVU,BC-D,Any,62623
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,SVU,BC-E,Any,101206
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,SVU,EWS,Any,54041
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,SVU,OC,Any,43916
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,SVU,SC-2,Any,118566
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,SVU,SC-3,Any,138588
+NEET,NEET UG MBBS (Andhra Pradesh),2025,Phase 3,SMCV,Siddhartha Medical College,Vijayawada,MBBS,MBBS,SVU,ST,Any,223293
